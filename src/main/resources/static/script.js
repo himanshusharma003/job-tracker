@@ -24,7 +24,7 @@ function displayJob(job) {
             return;
         }
 
-        const response = await fetch(`http://localhost:8080/jobs/${job.id}`, {
+        const response = await fetch(`/jobs/${job.id}`, {
             method: "PUT",
             headers: {
                 "Content-Type": "application/json"
@@ -59,7 +59,7 @@ function displayJob(job) {
 
     deleteButton.addEventListener("click", async function() {
         const response = await fetch(
-            `http://localhost:8080/jobs/${job.id}`,
+            `/jobs/${job.id}`,
             { method: "DELETE" }
         );
 
@@ -75,7 +75,7 @@ function displayJob(job) {
 }
 
 // GET: Fetch existing jobs
-fetch("http://localhost:8080/jobs")
+fetch("/jobs")
     .then(response => response.json())
     .then(jobs => {
         jobs.forEach(job => displayJob(job));
@@ -89,7 +89,7 @@ jobForm.addEventListener("submit", async function(event) {
     const role = document.getElementById("role").value;
     const status = document.getElementById("status").value;
 
-    const response = await fetch("http://localhost:8080/jobs", {
+    const response = await fetch("/jobs", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
