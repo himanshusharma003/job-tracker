@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #1e293b;
+}
+
+h2 {
+    color: #334155;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+#jobList {
+    margin-top: 20px;
+}
+
+#jobList div {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    width: 350px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#jobList h3 {
+    margin-top: 0;
+    color: #1e293b;
+}
